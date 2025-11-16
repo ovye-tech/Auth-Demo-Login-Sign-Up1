@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="utf-8" /> 
+  <meta name="viewport" content="width=device-width,initial-scale=1" /> 
+  <title>Auth Demo — Login & Sign Up</title> 
+  <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+  <div class="container"> 
+    <h1>Auth Demo (Login & Sign Up)</h1> 
+    <div class="tabs" role="tablist" aria-label="Authentication Tabs"> 
+      <div class="tab active" data-target="login" role="tab" aria-selected="true">Login</div> 
+      <div class="tab" data-target="signup" role="tab" aria-selected="false">Sign Up</div> 
+    </div> 
+ 
+    <!-- LOGIN --> 
+    <form id="loginForm" class="panel" data-panel="login" novalidate> 
+      <div class="field"> 
+        <label for="loginEmail">Email</label> 
+        <input id="loginEmail" name="email" type="email" required class="field-input" ariadescribedby="loginEmailError" /> 
+        <div id="loginEmailError" class="error-message" aria-live="polite"></div> 
+      </div> 
+ 
+      <div class="field"> 
+        <label for="loginPassword">Password</label> 
+        <input id="loginPassword" name="password" type="password" required minlength="8" class="field-input" aria-describedby="loginPasswordError" /> 
+        <div id="loginPasswordError" class="error-message" aria-live="polite"></div> 
+      </div> 
+ 
+      <div class="actions"> 
+        <button class="btn" type="submit">Login</button> 
+        <button type="button" class="btn secondary" id="loginDemoBtn">Demo Login</button> 
+      </div> 
+      <div id="loginMsg" aria-live="polite"></div> 
+    </form> 
+ 
+    <!-- SIGNUP --> 
+    <form id="signupForm" class="panel" data-panel="signup" style="display:none" novalidate> 
+      <div class="field"> 
+        <label for="signupName">Full Name</label> 
+        <input id="signupName" name="name" type="text" required class="field-input" ariadescribedby="signupNameError" /> 
+        <div id="signupNameError" class="error-message" aria-live="polite"></div> 
+      </div> 
+ 
+      <div class="field"> 
+        <label for="signupEmail">Email</label> 
+        <input id="signupEmail" name="email" type="email" required class="field-input" ariadescribedby="signupEmailError" /> 
+        <div id="signupEmailError" class="error-message" aria-live="polite"></div> 
+      </div> 
+ 
+      <div class="field"> 
+        <label for="signupPassword">Password</label> 
+        <input id="signupPassword" name="password" type="password" required minlength="8" class="field-input" aria-describedby="signupPasswordError" /> 
+        <div id="signupPasswordError" class="error-message" aria-live="polite"></div> 
+        <div class="hint">Password must be at least 8 characters.</div> 
+      </div> 
+ 
+      <div class="field"> 
+        <label for="signupConfirm">Confirm Password</label> 
+        <input id="signupConfirm" name="confirm" type="password" required class="field-input" ariadescribedby="signupConfirmError" /> 
+        <div id="signupConfirmError" class="error-message" aria-live="polite"></div> 
+      </div> 
+ 
+      <div class="actions"> 
+        <button class="btn" type="submit">Create Account</button> 
+        <button type="button" class="btn secondary" id="clearSignup">Clear</button> 
+      </div> 
+      <div id="signupMsg" aria-live="polite"></div> 
+    </form> 
+ 
+  </div> 
+ 
+<script src="script.js"></script> 
+</body> 
+</html>

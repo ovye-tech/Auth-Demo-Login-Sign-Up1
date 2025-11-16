@@ -1,0 +1,120 @@
+    :root { 
+        --accent:#0b7; 
+        --danger:#e74c3c; 
+        --muted:#666; 
+        font-family: system-ui, Arial; 
+    } 
+
+
+    body { 
+        margin: 20px; 
+        color:#072; 
+    } 
+
+
+    .container { 
+        max-width:720px; 
+        margin:0 auto; 
+        background:#fff; 
+        padding:20px; 
+        border-radius:8px; 
+        box-shadow:0 6px 18px rgba(0,0,0,0.06); 
+    } 
+
+
+    .tabs { 
+        display:flex; 
+        gap:8px; 
+        margin-bottom:18px; 
+    } 
+
+
+    .tab { 
+        padding:10px 16px; 
+        cursor:pointer; 
+        border-radius:6px; 
+        background:#f4f7f6; 
+    } 
+
+
+    .tab.active { 
+        background:var(--accent); 
+        color:#fff; 
+        font-weight:600; 
+    } 
+
+
+    form { 
+        margin-top:8px; 
+    } 
+
+
+    .field { 
+        margin-bottom:12px; 
+    } 
+
+
+    label { 
+        display:block; 
+        font-weight:600; 
+        margin-bottom:6px; 
+    } 
+
+
+    input { 
+        width:100%; 
+        padding:10px; 
+        border-radius:6px; 
+        border:1px solid #ccd; 
+    } 
+
+
+    .error .field-input { 
+        border-color: var(--danger); 
+    } 
+
+
+    .error-message { 
+        color:var(--danger); 
+        font-size:0.9rem; 
+        margin-top:6px; 
+        min-height:18px; 
+    } 
+
+
+    .actions { 
+        margin-top:14px; 
+        display:flex; 
+        gap:10px; 
+        align-items:center; 
+    } 
+
+
+    .btn { 
+        padding:10px 14px; 
+        border-radius:6px; 
+        background:var(--accent); 
+        color:#fff; border:0; 
+        cursor:pointer; 
+    } 
+
+
+    .btn.secondary { 
+        background:#777; 
+    }
+    
+
+    .success {
+         padding:10px; 
+         background:#e6ffef; 
+         color:#045; 
+         border:1px solid #bfeed7; 
+         border-radius:6px;
+         margin-top:12px; 
+        } 
+
+
+    .hint { 
+        font-size:0.9rem; 
+        color:var(--muted); 
+    } 
